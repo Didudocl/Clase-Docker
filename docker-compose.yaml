@@ -36,7 +36,7 @@ services:
     build:
       context: ./frontend
       args:
-        VITE_BASE_URL: http://localhost:3000/api
+        VITE_BASE_URL: ${VITE_BASE_URL}
     ports:
       - "4173:4173"
 
